@@ -207,7 +207,7 @@ curl -X POST http://localhost:8000/scan \
 -H "Content-Type: application/json" \
 -H "X-ReadyOps-Token: your-platform-secret-token" \
 -d '{
-  "cluster_name":"criterion-k8s",
+  "cluster_name":" ",
   "triggered_by":"readyops-platform"
 }'
 ```
